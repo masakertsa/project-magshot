@@ -92,6 +92,12 @@ When scaling water landings from compact cargo capsules to larger human-rated **
 - **Two-Stage Aerated Deceleration Corridor:** Combined with the crew's internal **liquid-immersion G-cabins**, the entry zone of the artificial basin uses dense subsurface micro-bubble injection alongside floating algae to cut initial water density nearly in half—transitioning smoothly into denser, un-aerated water further down the tapering channel for a gentle < 3 G stop.
 
 ---
+## 🔗 End-to-End Cislunar Architecture (Companion Systems)
+
+**Project MagShot** serves as the terrestrial launch and splashdown recovery anchor of a unified, propellantless Earth–Moon logistics loop, seamlessly integrating with two companion open-source architectures:
+
+- **Orbital Transfer — [Dual-Stage Water Shield](https://github.com/masakertsa/Dual-Stage-Water-Shield):** Receives MagShot payloads in LEO for station-to-station transit to lunar orbit without atmospheric entry—utilizing a 1.2 m compartmentalized asteroid-water hull, tandem Cherenkov/Seebeck power, self-healing STF membranes, and AI-isolated quartz bioreactors.
+- **Lunar Surface & Orbital Capture — [Project Lunar-Cradle](https://github.com/masakertsa/project-lunar-cradle):** Captures incoming cargo via a momentum-balanced Dual Skyhook, harvests Helium-3 using autonomous ISRU drones and far-side micro-reactors, and launches return capsules back toward Earth's MagShot deceleration basin.
 
 ## 📄 License
 
